@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AdditionalPackageTags>hosting mongodb community-search mongot</AdditionalPackageTags>
+    <Description>MongoDB Community Server and Community Search support for Aspire.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting" />
+    <PackageReference Include="MongoDB.Driver" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="CommunityToolkit.Aspire.Hosting.MongoDB.CommunitySearch.Tests"></InternalsVisibleTo>
+  </ItemGroup>
+
+</Project>
